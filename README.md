@@ -2,13 +2,13 @@
 
 An app for tracking expenses. Made with love by Bondan Jody.
 
-## Requirements
+## Requirements 📋
 
 1. Git CLI v2.43.0 (or later).
 1. Node.js v24.11.1 (or later).
 1. PostgreSQL v16.11 (or later).
 
-## Installation
+## Installation 🔧
 
 1. Clone repository :
 
@@ -38,3 +38,13 @@ npm install
 npx sequelize-cli db:migrate
 ```
 
+## Optional 🔄
+
+A. Initial Superadmin 
+
+I have created a seeder file for users with the `superadmin` role for initial account requirements. You can run it immediately or change the account and password values in the `001-seed-superadmin.ts` file.
+Run the following command to execute the superadmin seeder:
+
+```bash
+npx sequelize-cli db:seed --seed 001-seed-superadmin.ts
+```
