@@ -1,60 +1,40 @@
-# Nuxt Starter Template
+# B-ExpenseTracker App
 
-[![Nuxt UI](https://img.shields.io/badge/Made%20with-Nuxt%20UI-00DC82?logo=nuxt&labelColor=020420)](https://ui.nuxt.com)
+An app for tracking expenses. Made with love by Bondan Jody.
 
-Use this template to get started with [Nuxt UI](https://ui.nuxt.com) quickly.
+## Requirements
 
-- [Live demo](https://starter-template.nuxt.dev/)
-- [Documentation](https://ui.nuxt.com/docs/getting-started/installation/nuxt)
+1. Git CLI v2.43.0 (or later).
+1. Node.js v24.11.1 (or later).
+1. PostgreSQL v16.11 (or later).
 
-<a href="https://starter-template.nuxt.dev/" target="_blank">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ui.nuxt.com/assets/templates/nuxt/starter-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://ui.nuxt.com/assets/templates/nuxt/starter-light.png">
-    <img alt="Nuxt Starter Template" src="https://ui.nuxt.com/assets/templates/nuxt/starter-light.png">
-  </picture>
-</a>
+## Installation
 
-> The starter template for Vue is on https://github.com/nuxt-ui-templates/starter-vue.
-
-## Quick Start
-
-```bash [Terminal]
-npm create nuxt@latest -- -t github:nuxt-ui-templates/starter
-```
-
-## Deploy your own
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-name=starter&repository-url=https%3A%2F%2Fgithub.com%2Fnuxt-ui-templates%2Fstarter&demo-image=https%3A%2F%2Fui.nuxt.com%2Fassets%2Ftemplates%2Fnuxt%2Fstarter-dark.png&demo-url=https%3A%2F%2Fstarter-template.nuxt.dev%2F&demo-title=Nuxt%20Starter%20Template&demo-description=A%20minimal%20template%20to%20get%20started%20with%20Nuxt%20UI.)
-
-## Setup
-
-Make sure to install the dependencies:
+1. Clone repository :
 
 ```bash
-pnpm install
+git clone https://github.com/bondanjody/nuxt-b-expense-tracker-app.git
 ```
 
-## Development Server
-
-Start the development server on `http://localhost:3000`:
+2. Go into cloned repository :
 
 ```bash
-pnpm dev
+cd nuxt-b-expense-tracker-app
 ```
 
-## Production
-
-Build the application for production:
+3. Install required packages :
 
 ```bash
-pnpm build
+npm install
 ```
 
-Locally preview production build:
+4. Make `.env` file in the root of the project. Fill with lines from `.env.example` and make adjustment for the environment.
+
+5. Make sure required database is created.
+
+6. Run the following command of migration :
 
 ```bash
-pnpm preview
+npx sequelize-cli db:migrate
 ```
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
